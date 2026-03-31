@@ -10,7 +10,7 @@ if(isset($_SESSION['admin'])){
 <head>
 	<title>Login Area</title>
 	<link rel="stylesheet" type="text/css" href="../Assets/css/bootstrap.min.css">
-	<link rel="shortcut icon" href="../Assets/img/icon.png">
+	<link rel="shortcut icon" href="../Assets/img/osim.png">
 	<link href="../Assets/css/sweetalert.css" rel="stylesheet">
 	<script src="../Assets/js/sweetalert.min.js"></script>
 	<style type="text/css">

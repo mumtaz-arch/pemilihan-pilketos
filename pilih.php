@@ -10,7 +10,7 @@ $no    = 1
 ?>
 
 <div class="container">
-<h1 id="h2">Pemilihan Ketua OSIS SMK PLUS AL-MAFTUH <?=date('Y'); ?></h1>
+<h1 id="h2">Pemilihan Ketua OSIM MTs AN NAJAH REO <?=date('Y'); ?></h1>
 	<div id="rowrow" class="row">
 	<?php  foreach($calon as $row):
 		$foto = str_replace("../", "", $row['foto']);

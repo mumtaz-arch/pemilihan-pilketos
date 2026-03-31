@@ -1473,11 +1473,11 @@ class PHPExcel_Worksheet implements PHPExcel_IComparable
     /**
      * Set conditional styles
      *
-     * @param $pCoordinate string E.g. 'A1'
      * @param $pValue PHPExcel_Style_Conditional[]
+     * @param $pCoordinate string E.g. 'A1'
      * @return PHPExcel_Worksheet
      */
-    public function setConditionalStyles($pCoordinate = 'A1', $pValue)
+    public function setConditionalStyles($pValue, $pCoordinate = 'A1')
     {
         $this->_conditionalStylesCollection[$pCoordinate] = $pValue;
         return $this;

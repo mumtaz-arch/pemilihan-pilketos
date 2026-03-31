@@ -6,7 +6,7 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<title>E-PILKETOS SMP PGRI 7</title>
 	<link rel="stylesheet" href="Assets/css/bootstrap.min.css">
-	<link rel="shortcut icon" href="Assets/img/icon.png">
+	<link rel="shortcut icon" href="Assets/img/osim.png">
 	<link rel="stylesheet" href="Assets/css/index.css">
 	<link rel="stylesheet" href="Assets/css/sweetalert.css">
 	<script src="Assets/js/sweetalert.min.js"></script>
@@ -48,7 +48,7 @@ if ($link) {
   <div class="container">
     <div class="navbar-header">
       <a class="navbar-brand" href="#">
-        <img style="height: 100%;" alt="Brand" src="Assets/img/ready.png">
+        <img style="height: 100%;" alt="Brand" src="Assets/img/logo.png">
       </a>
     </div>
 	    <ul class="nav navbar-nav navbar-right">

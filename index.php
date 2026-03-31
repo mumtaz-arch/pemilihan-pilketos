@@ -7,7 +7,7 @@ if(isset($_SESSION['user'])){
 <div class="container">
 	<div id="row" class="row">
 		<div class="col-md-3 col-sm-6">
-		<img id="kpo" src="https://www.mahmud-alfauzi.com/wp-content/uploads/2019/06/logokpo.png" class="img-responsive" alt="Komisi Pemilihan OSIS">
+		<img id="kpo" src="Assets/img/osim.png" class="img-responsive" alt="Komisi Pemilihan OSIS">
 		</div>
 		<div class="col-md-3 col-sm-6">
 			<p id="cara" class="pull-left">
@@ -17,7 +17,7 @@ if(isset($_SESSION['user'])){
 			</p>
 		</div>
 		<div class="col-md-6 col-sm-12">
-			<h1>E-PILKETOS</h1><h1 id="h2">Pemilihan Ketua OSIS SMK PLUS AL-MAFTUH <?=date('Y'); ?></h1>
+			<h1>E-PILKETOS</h1><h1 id="h2">Pemilihan Ketua OSIM MTs AN NAJAH REO <?=date('Y'); ?></h1>
 			<center>
 				<div id="default" class="panel panel-default">
 					<div class="panel-body">

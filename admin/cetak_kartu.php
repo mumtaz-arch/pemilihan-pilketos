@@ -243,7 +243,7 @@ while($row = mysqli_fetch_assoc($result)) {
             <div class="card">
                 <div class="watermark">E-PILKETOS SMP</div>
                 <div class="card-header">
-                    <img src="../Assets/img/icon.png" alt="Logo">
+                    <img src="../Assets/img/osim.png" alt="Logo">
                     <div class="card-title">KARTU PEMILIH E-PILKETOS</div>
                 </div>
                 

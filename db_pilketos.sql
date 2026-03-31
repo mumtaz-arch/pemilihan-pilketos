@@ -79,7 +79,7 @@ INSERT INTO `calon` (`id`, `nama`, `kelas`, `organisasi`, `visi`, `misi`, `foto`
 CREATE TABLE `data` (
   `id` int(11) NOT NULL,
   `nis` char(10) NOT NULL,
-  `nama2` varchar(25) NOT NULL,
+  `nama2` varchar(100) NOT NULL,
   `nama` varchar(50) NOT NULL,
   `kelas` varchar(50) NOT NULL,
   `jk` varchar(1) NOT NULL,

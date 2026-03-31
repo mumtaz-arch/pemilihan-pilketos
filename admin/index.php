@@ -13,7 +13,7 @@ if(!isset($_SESSION['admin'])){
 
 <link href="../Assets/css/bootstrap.min.css" rel="stylesheet">
 <link href="../Assets/css/styles.css" rel="stylesheet">
-<link rel="shortcut icon" href="../Assets/img/icon.png">
+<link rel="shortcut icon" href="../Assets/img/osim.png">
 
 <!--Icons-->
 <script src="../Assets/js/lumino.glyphs.js"></script>

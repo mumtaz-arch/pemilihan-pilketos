@@ -10,13 +10,13 @@ $no    = 1
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<title>Laporan Hasil Pemilihan Ketua OSIS | E-Pilketos</title>
-	<link rel="shortcut icon" href="../../Assets/img/icon.png">
+	<link rel="shortcut icon" href="../../Assets/img/osim.png">
 	<link rel="stylesheet" href="../../Assets/css/bootstrap.min.css">
 </head>
 <body style="width: 100%;">
 	<div class="row">
 		<div class="col-md-12">
-		<h4 class="text-center">Laporan Hasil Pemilihan Ketua OSIS SMK Plus Al-Maftuh <?php echo date('Y'); ?></h4>
+		<h4 class="text-center">Laporan Hasil Pemilihan Ketua OSIM MTs AN NAJAH REO <?php echo date('Y'); ?></h4>
 			<table class="table table-bordered">
 				<thead>
 					<tr>

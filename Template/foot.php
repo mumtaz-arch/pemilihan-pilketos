@@ -1,8 +1,8 @@
 <nav id="foot" class="navbar navbar-default navbar-fixed-bottom">
   <div class="container">
-	    <p class="navbar-text">Copyright &copy; <?=date('Y'); ?> E-Pilketos SMK PLUS AL-MAFTUH </p>
+	    <p class="navbar-text">Copyright &copy; <?=date('Y'); ?> E-Pilketos MTs An Najah Reo </p>
 	    <p id="alamat" class="navbar-text navbar-right">
-	    Jalan Caringin Pasir Datar Km. 03 Desa Sukamulya Kec. Caringin Kab. Sukabumi (43154)
+	    Kompleks Pondok Pesantren Pancasila Reo, Jl.Raya Reo Ruteng km.01 Reo Manggarai NTT (86592)
 	    </p>
   </div>
 </nav>
